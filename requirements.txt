@@ -1,0 +1,10 @@
+
+streamlit>=1.36
+requests
+chromadb
+folium
+streamlit-folium
+pypdf
+sentence-transformers
+groq
+numpy
